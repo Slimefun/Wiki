@@ -14,6 +14,7 @@ Right-clicking an input node displays an interface to configure the following se
 * **3x3 grid** - Items placed there are included/excluded from being sent into the network.
 * **Type: Whitelist/Blacklist** - Controls whether the items in the grid are whitelisted (included) or blacklisted (excluded).
 * **Include Sub-IDs/Durability** - If enabled, only the items with the same durability as the ones in the grid will be whitelisted/blacklisted.
+* **Smart-Filling Mode** - Off by default. When enabled, the node stops looking for free slots in the receiving inventory once it reaches a full stack of the item being transferred. An empty slot encountered before that stack can still receive items.
 * **Round-Robin Mode** - If enabled, items will be distributed equally on the channel.
 * **Include Lore** - If enabled, only the items with the same lore as the ones in the grid will be whitelisted/blacklisted.
 * **Channel** - The channel in which items are sent.
